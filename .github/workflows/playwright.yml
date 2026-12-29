@@ -1,4 +1,4 @@
-name: Run Playwright and TypeScript Tests
+name: Run Playwright and TypeScript Tests and Test Result Visualization
 
 on:
   push:
@@ -10,8 +10,6 @@ on:
     branches:
       - Master
       - main
-
-  workflow_dispatch:
 
 permissions:
   contents: read
